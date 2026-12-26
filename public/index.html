@@ -230,7 +230,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
       scaffolding.height = 400;
       scaffolding.resizeMode = "preserve-ratio";
       scaffolding.editableLists = false;
-      scaffolding.usePackagedRuntime = true;
+      scaffolding.usePackagedRuntime = false;
       scaffolding.setup();
       scaffolding.appendTo(appElement);
 
@@ -290,7 +290,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
   </script>
   <script>
     try {
-      if (/^https?:$/.test(location.protocol)) { const v = "11b2ae96f331f989f95dca286b70afb8";
+      if (/^https?:$/.test(location.protocol)) { const v = "21b9dca2eb10cdc5da13463c79fad0ea";
     setInterval(() => fetch('version', { cache: 'no-store' }).then(r => r.ok ? r.text() : v)
       .then(t => { if (/^[0-9a-f]{32}$/.test(t) && t !== v) location.reload(); }).catch(() => {}), 5000); }
     } catch (e) {

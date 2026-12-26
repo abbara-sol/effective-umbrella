@@ -18,6 +18,7 @@ const SERVER_URL = process.env.SERVER_URL || ''; // only for static hosting such
     stageWidth: 640, stageHeight: 400, autoplay: true, target: 'html' });
   for (const c of Object.values(o.controls)) c.enabled = false; // no green flag / stop / fullscreen buttons
   o.app.windowTitle = 'KitPVP';
+  o.packagedRuntime = false;
   // the version changes only when the game or the builder changes (zip timestamps are ignored)
   const hash = crypto.createHash('sha256').update(JSON.stringify(project)).update(fs.readFileSync(__filename));
   for (const f of fs.readdirSync(path.join(__dirname, '..', 'game', 'assets')).sort()) hash.update(f).update(fs.readFileSync(path.join(__dirname, '..', 'game', 'assets', f)));
