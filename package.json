@@ -1,0 +1,16 @@
+{
+  "name": "pvpworld-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tools/build.js",
+    "import": "node tools/import.js",
+    "export": "node tools/export.js"
+  },
+  "dependencies": {
+    "@turbowarp/packager": "3.14.0",
+    "jszip": "3.10.1",
+    "ws": "8.23.4"
+  }
+}
